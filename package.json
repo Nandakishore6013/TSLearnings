@@ -1,0 +1,19 @@
+{
+  "name": "project1_ts",
+  "version": "1.0.0",
+  "description": "Learn TS Basics",
+  "keywords": [
+    "learn",
+    "TypeScript"
+  ],
+  "license": "ISC",
+  "author": "Namburi Nandakishore",
+  "type": "commonjs",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "dependencies": {
+    "typescript": "^7.0.2"
+  }
+}
